@@ -1,0 +1,119 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #f8f8f8;
+
+}
+
+/* Main Content Styles */
+.about-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 40px 20px;
+    background: rgba(76, 175, 80, 0.1);
+   
+}
+
+.about-section .column {
+    background: rgba(76, 175, 80, 0.2);
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1;
+    margin: 10px;
+        box-shadow: 1px 7px 6px 2px rgb(50 54 51 / 10%);
+}
+
+.about-section h2 {
+    color: #4CAF50;
+}
+
+.about-section p {
+    color: #555;
+}
+
+/* Footer Styles */
+.footer{
+       background-color: #eaf0ea;
+    color: #110e0e;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    flex-wrap: wrap;
+}
+
+footer .feedback {
+    display: flex;
+    align-items: center;
+    width: auto;
+    margin: 30px;
+    width: 400px;
+    padding: 20px;
+    opacity: 0;
+    transform: translateX(-100%);
+    animation: slideIn 1s forwards;
+    box-sizing: content-box;
+    border: 2px solid #f8eded;
+    border-radius: 10px;
+    box-shadow: 17px 9px 6px 4px rgb(28 182 65 / 10%);
+}
+
+footer .feedback:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+footer .feedback:nth-child(3) {
+    animation-delay: 1s;
+}
+
+footer .feedback:nth-child(4) {
+    animation-delay: 1.5s;
+}
+
+footer .feedback:nth-child(5) {
+    animation-delay: 2s;
+}
+
+footer .feedback:nth-child(6) {
+    animation-delay: 2.5s;
+}
+
+footer .feedback img {
+   height: 100px;
+    border-radius: 5%;
+    margin-right: 10px;
+}
+
+footer .feedback p {
+    margin: 0;
+}
+
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+}

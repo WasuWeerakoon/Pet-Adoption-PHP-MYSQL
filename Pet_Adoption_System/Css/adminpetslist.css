@@ -1,0 +1,157 @@
+/* Responsive table */
+.table-responsive {
+    margin-bottom: 15px;
+}
+
+.table img {
+    max-width: 50px;
+    border-radius: 20px;
+    height: 100px;
+     box-shadow:7px 5px 20px 0px rgb(0 0 0 / 20%);
+}
+.button {
+    border: 2px solid red;
+    border-radius: 20px;
+    color: #fff;
+    padding: 8px 32px;
+    background-color: red;
+    box-shadow: 7px 5px 20px 0px rgb(0 0 0 / 20%);
+}
+.table-responsive .table td, .table th {
+    padding: .75rem;
+    vertical-align: middle;
+    border-top: 1px solid #dee2e6;
+}
+@media (max-width: 768px) {
+    .navbar-nav .nav-link {
+        text-align: center;
+    }
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.navbar {
+    background-color: #ffffff !important;
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow:7px 5px 20px 0px rgb(0 0 0 / 20%);
+
+}
+nav{
+    height:100px;
+}
+.link {
+    text-decoration: none;
+    font-size: 20px;
+    font-family: cursive;
+    color: black;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.link:hover {
+    color: #970e04;
+    font-weight: bold;
+}
+
+.link.active {
+    color: #094c98;
+}
+
+li.nav-item {
+    margin-right: 40px;
+}
+
+.navbar-toggler {
+    visibility: hidden;
+    margin-right: 30px;
+}
+.site-logo {
+    width: 100px;
+    height: auto;
+}
+
+.auth-logo {
+    color: black;
+    width: 30px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.show {
+    display: block !important;
+}
+
+
+
+
+
+@media (max-width: 480px) {
+
+    .content {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        margin: 20px;
+        background-color: rgba(255, 255, 255, 0.8);
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+}
+
+
+
+
+@media (max-width: 768px) {
+
+
+    .footer-section {
+        margin-bottom: 20px;
+    }
+}
+
+@media screen and (max-width:800px) {
+    .navbar-toggler {
+        visibility: visible;
+    }
+
+    li.nav-item {
+        margin-right: 40px;
+        margin-bottom: 10px;
+    }
+
+    .nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        margin-top: 250px;
+        background-color: #FFFBFB !important;
+        width: 100%;
+        text-align: center;
+    }
+.navbar {
+    background-color: #ffffff !important;
+   
+    box-shadow:7px 5px 20px 0px rgb(0 0 0 / 20%);
+
+}
+    #nav-menu {
+        display: none;
+    }
+    #nav-menu.show {
+        display: block;
+        margin-top: 300px;
+    }
+
+    .link {
+        margin-bottom: 10px;
+    }
+}
+@media screen and (max-width: 410px) {
+    .navbar {
+        width: 100%;
+    }
+}
